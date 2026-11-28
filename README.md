@@ -35,4 +35,4 @@ Get the latest version of the mod, check out release notes, and download pre-bui
 2. Extract the contents into the game's main directory where the primary game executable (`.exe`) is located.
 3. Ensure the DLL file replaces or hooks correctly alongside the game's native graphics DLLs.
 4. Launch the game and configure the settings according to your preference.
-                                                      
+                                                       
